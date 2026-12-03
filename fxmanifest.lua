@@ -11,14 +11,14 @@ dependencies { 'ox_lib' }
 
 shared_scripts {
     '@ox_lib/init.lua',
-    'config.lua',
+    'shared/**',
 }
 
 server_scripts {
-    'fsm.lua',
-    'bridge.lua',
-    'server.lua',
+    'server/**',
 }
 
-client_script 'client.lua'
+client_scripts {
+    'client/**',
+}
 
